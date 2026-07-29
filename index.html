@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <h1>Employee Management Portal</h1>
+
+        <div class="navbar">
+            <button>Add Employee</button>
+            <button>Employee List</button>
+        </div>
+
+        <!-- ^Emp Form -->
+
+        <div class="form-section">
+            <h2>Add Employee</h2>
+
+            <form id="employeeForm">
+
+            <input type="text" id="name" placeholder="Employee Name">
+            <input type="email" id="email" placeholder="Email">
+            <input type="text" id="department" placeholder="Department">
+            <input type="number" id="salary" placeholder="Salary">
+
+            <button type="submit">Save Employee</button>
+            </form>
+
+         <!--^ Emp table -->
+
+            <div class="table-section">
+                <h2>Employee List</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Department</th>
+                            <th>Salary</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="employeeTable">
+
+                    </tbody>
+                </table>
+            </div>
+
+    
+
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
